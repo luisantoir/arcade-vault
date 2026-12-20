@@ -20,6 +20,9 @@ Arcade Vault es una plataforma para jugar online y competir por la mayor cantida
 
 El trabajo sigue **Spec Driven Design** con los skills `/spec` (escribir una spec) y `/spec-impl` (implementar una spec) de `Klerith/fernando-skills`. Se instalan con `npx skills@latest add Klerith/fernando-skills`. Hay que escribir la spec antes de implementar una funcionalidad.
 
+## Skills 
+Usa siempre /frontend-desing, cuando quieras hacer diseños html
+
 ## Comandos
 
 ```bash
